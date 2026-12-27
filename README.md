@@ -60,6 +60,8 @@ LSPosed-модуль для устройств на базе **OriginOS 5 / Orig
 ./gradlew assembleDebug
 ```
 
+Для публикации релиза отправьте тег вида `v0.6.7`. GitHub Actions соберёт release APK и создаст GitHub Release с автоматически сформированными заметками. APK публикуется без подписи.
+
 ## Автор и контакты
 
 - **NeFaniZzz** (Telegram: `NeFaniZzz`)

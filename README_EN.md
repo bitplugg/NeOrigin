@@ -60,6 +60,8 @@ To build a debug APK:
 ./gradlew assembleDebug
 ```
 
+To publish a release, push a tag such as `v0.6.7`. GitHub Actions builds the release APK and creates a GitHub Release with generated release notes. The APK is unsigned.
+
 ## Author
 
 - **NeFaniZzz** (Telegram: `NeFaniZzz`)
