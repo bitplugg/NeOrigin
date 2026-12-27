@@ -60,7 +60,9 @@ To build a debug APK:
 ./gradlew assembleDebug
 ```
 
-To publish a release, push a tag such as `v0.6.7` or create a release on GitHub. GitHub Actions builds the release APK and attaches it to the release (or creates a release with generated notes). The APK is unsigned.
+To publish a release, push a tag such as `v0.6.7` or create a release on GitHub. GitHub Actions builds a signed release APK and attaches it to the release (or creates a release with generated notes).
+
+The workflow signs the APK with the public AOSP testkey, downloading it from AOSP sources and creating a keystore during the build. The signature remains the same between releases, so updates can be installed over previous versions. The test key is public: this signature is suitable only for testing and does not verify the APK's authenticity.
 
 ## Author
 
